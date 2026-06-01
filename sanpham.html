@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style1.css">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css" />
+
+    <!-- JQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+    <form action="" id="login">
+        <div class="close">X</div>
+
+        <div class="row text-center">
+            <h3>ĐĂNG NHẬP</h3>
+        </div>
+
+        <div class="fm my-3">
+            <input type="text" class="w-100" id="user" placeholder="user">
+        </div>
+
+        <div class="fm">
+            <input type="password" class="w-100" id="password" placeholder="password">
+        </div>
+
+        <div class="w-100 text-center mt-2">
+            <div class="div">
+                <button id="submit" style="width: 150px;" class="btn btn-success">
+                    Đăng Nhập
+                </button>
+            </div>
+        </div>
+    </form>
+
+    <form action="" id="lh">
+        <div class="close">X</div>
+
+        <div class="row text-center">
+            <h3>Liên hệ</h3>
+        </div>
+
+        <div class="fm my-3">
+            <input type="text" class="w-100" id="email" placeholder="email">
+        </div>
+
+        <div class="fm">
+            <textarea cols="35" rows="10"
+                placeholder="Hãy ghi điều bạn muốn nói với shop nhé..."></textarea>
+        </div>
+
+        <div class="w-100 text-center mt-2">
+            <div class="div">
+                <button style="width: 150px;" class="btn btn-success">
+                    Gửi
+                </button>
+            </div>
+        </div>
+    </form>
+
+    <!-- GIỎ HÀNG -->
+    <div id="cart">
+
+        <div class="close-cart">X</div>
+
+        <div class="text-center">
+            <h3>
+                <i class="fa-solid fa-cart-shopping"></i>
+                GIỎ HÀNG
+            </h3>
+
+            <hr>
+        </div>
+
+        <div class="cart-body">
+
+            <table class="table table-hover">
+
+                <thead>
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Giá</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Hoa Kẽm Nhung</td>
+                        <td>150.000đ</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <h5 class="text-end">Tổng: 150.000đ</h5>
+
+        </div>
+
+        <button class="btn btn-outline-secondary w-100 mt-3">
+            <a href="giohang.html" style="color: black;">
+                Thanh Toán
+            </a>
+        </button>
+
+    </div>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="row frame-heaer">
+
+            <div class="row">
+
+                <div class="col-md-8 cch text-center text-light">
+                    SHOP KẼM NHUNG MYLOVE - TRAO GỬI YÊU THƯƠNG
+                </div>
+
+                <div class="col-md-4 cch text-center">
+
+                    <button type="button" class="btn btn-light" id="btn-login">
+                        <i class="fa-solid fa-circle-user text-dark"
+                            style="font-size: 21px;"></i>
+                    </button>
+
+                    <button type="button" class="btn btn-light" id="btn-lh">
+                        <i class="fa-solid fa-square-phone text-dark"
+                            style="font-size: 22px;"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- CONTAINER -->
+    <div class="container">
+
+        <!-- MENU -->
+        <div class="row">
+
+            <nav class="navbar navbar-expand-sm navbar-dark bg-white">
+
+                <div class="container-fluid">
+
+                    <a class="navbar-brand" href="#">
+                        <img src="./img/logo.jpg" width="50px">
+                    </a>
+
+                    <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mynavbar">
+
+                        <span class="navbar-toggler-icon"></span>
+
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="mynavbar">
+
+                        <ul class="navbar-nav me-auto">
+
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="index.html">
+                                    Trang Chủ
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="gioithieu.html">
+                                    Giới Thiệu
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="sanpham.html">
+                                    Sản Phẩm
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="tintuc.html">
+                                    Tin Tức
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-black active" href="lienhe.html">
+                                    Liên Hệ
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="giohang.html" href="javascript:void(0)">Giỏ Hàng</a>
+                            </li>
+                        </ul>
+
+                        <form class="d-flex">
+
+                            <input class="form-control me-2"
+                                type="text"
+                                placeholder="Tìm kiếm">
+
+                            <button class="btn btn-primary me-2" type="button">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+
+                        </form>
+
+                        <button class="btn btn-primary me-lg-4" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+<!-- THAY TOÀN BỘ PHẦN NÀY -->
+
+<!-- TIÊU ĐỀ -->
+<div class="row my-4 border-bottom">
+    <h3>
+        <i class="fa-solid fa-gift"></i>
+        DANH SÁCH SẢN PHẨM
+    </h3>
+</div>
+
+<!-- DANH SÁCH SẢN PHẨM -->
+<div class="row my-4">
+
+    <!-- SẢN PHẨM 1 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkep1.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẹp đôi hoa
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    70.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 2 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkep2.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẹp đơn hoa
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    65.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 3 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/sphoa2.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Hoa đơn loại
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    120.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 4 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkem8.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẽm pastel
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    45.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 5 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/sphoa5.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Hoa phối loại
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    150.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 6 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkep8.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẹp hoa nhỏ
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    80.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 7 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkep9.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẹp ngẫu nhiên
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    75.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SẢN PHẨM 8 -->
+    <div class="col-md-3 mb-4">
+
+        <div class="card text-center h-100">
+
+            <img src="./img/spkem5.jpg"
+                class="card-img-top"
+                alt="">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Kẽm nhung thường
+                </h5>
+
+                <p class="text-danger fw-bold">
+                    40.000đ
+                </p>
+
+                <button class="btn btn-success">
+                    Mua Ngay
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- FOOTER -->
+    <footer class="mt-5">
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <h3>Shop Kẽm Nhung</h3>
+
+                <p>Công ty trách nhiệm hữu hiệu.</p>
+
+                <p>© 2026 Website Bán Hàng</p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h3>Các địa chỉ chi nhánh</h3>
+
+                <p>Địa chỉ chi nhánh 1: Đường AD, Phường BCC, TP.HCM</p>
+
+                <p>Địa chỉ chi nhánh 2: Đường EFV, Phường MNT, TP.HCM</p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h3>Hỗ trợ khách hàng</h3>
+
+                <p>Hotline: 0123 456 789</p>
+
+                <p>Email: shopkemnhung@gmail.com</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+
+        $(document).ready(function () {
+
+            $("#login").hide();
+            $("#lh").hide();
+            $("#cart").hide();
+
+            // LOGIN
+            $("#btn-login").click(function () {
+                $("#login").fadeToggle();
+            });
+
+            // LIÊN HỆ
+            $("#btn-lh").click(function () {
+                $("#lh").fadeToggle();
+            });
+
+            // GIỎ HÀNG
+            $(".fa-cart-shopping").closest("button").click(function () {
+                $("#cart").fadeToggle();
+            });
+
+            // ĐÓNG
+            $(".close").click(function () {
+                $("#login").hide();
+                $("#lh").hide();
+            });
+
+            $(".close-cart").click(function () {
+                $("#cart").hide();
+            });
+
+        });
+
+        // LOGIN
+        document.getElementById("login").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            let user = document.getElementById("user").value;
+            let password = document.getElementById("password").value;
+
+            if (user === "admin" && password === "1234") {
+
+                alert("Đăng nhập thành công!");
+
+            } else {
+
+                alert("Sai tài khoản hoặc mật khẩu!");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

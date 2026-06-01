@@ -1,0 +1,301 @@
+/* --- 1. Thiết lập chung (Reset & Base) --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+h3 {
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    /* background: linear-gradient(to right, #ec407a, #d81b60); */
+}
+
+ul {
+    list-style-position: inside;
+    text-align: center;
+    padding-left: 0;
+}
+
+/* --- 2. Layout & Containers --- */
+.container1 {
+    width: 60%;
+    margin: auto;
+}
+
+.frame-heaer {
+    height: 50px;
+    background-color: #f8bbd0;
+}
+
+.navbar {
+    border-bottom: 2px solid #f8bbd0;
+}
+
+footer {
+    background-color: #f8bbd0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* --- 3. Thành phần Sản phẩm (Cards & Images) --- */
+.product {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card, .product img, .frame {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product img {
+    width: 200px;
+    margin: 10px;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.card:hover, .product img:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.main-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* --- 4. Sidebar & Danh mục --- */
+.frame-danhmuc, .sidebar {
+    background-color: #fce4ec;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.sidebar { background: #fff; }
+
+.frame-danhmuc ul, .sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.frame-danhmuc ul li, .sidebar li {
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.frame-danhmuc ul li:hover, .sidebar li:hover {
+    background-color: #f8bbd0;
+    color: #e91e63;
+}
+
+/* --- 5. Popups (Login & Cart) --- */
+#login, #cart {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+    z-index: 1000;
+    width: 350px;
+    display: none;
+}
+
+.close, .close-cart {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    color: red;
+    font-size: 20px;
+}
+
+#lh, #cart {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+    z-index: 1000;
+    width: 350px;
+    display: none;
+}
+
+.close, .close-cart {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    color: red;
+    font-size: 20px;
+}
+
+
+/* --- 6. Đánh giá (Reviews) --- */
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.review-card {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+}
+
+.review-info img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* --- 7. Tiện ích & Khác --- */
+.cch {
+    line-height: 50px;
+    font-weight: bold;
+}
+
+.detail {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.frame {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.frame img {
+    width: 100%;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.frame img:hover { transform: scale(1.1); }
+
+.news-title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.table-warning {
+    background-color: #ffc107 !important;
+}
+
+#chitiet { display: none; }
+
+.s1 {
+    border: 1px solid gray;
+    height: 500px;
+}
+
+    #login, #cart {
+        position: fixed; 
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+        z-index: 9999; 
+        width: 400px;
+        display: none; 
+    }
+
+    .close, .close-cart {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        color: red;
+        font-size: 20px;
+    }
+    .table-warning {
+        background-color: #ffc107 !important;
+    }
+    
+    #checkout-section .card {
+        border-radius: 10px;
+        border: 1px solid #ddd;
+    }
+
+    #login {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 20px;
+        border: 1px solid #ccc;
+        z-index: 1000;
+        width: 300px;
+    }
+    .table img{
+        border-radius: 10px;
+    }
+    
+    .plus,
+    .minus{
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        padding: 0;
+    }
+    
+    .table{
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+    
+    .table thead{
+        background: #ffb3c6;
+        color: white;
+    }
+    
+    #checkout-section .card{
+        border-radius: 20px;
+        border: none;
+    }

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHI TIET</title>
+    <link rel="stylesheet" href="./css/style1.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<body>
+
+    <form action="" id="login">
+        <div class="close">X</div>
+        <div class="row text-center">
+            <h3>ĐĂNG NHẬP</h3>
+        </div>
+
+        <label for="">Tài khoản</label>
+        <input type="text" style="width: 100%;">
+
+        <label for="">Password</label>
+        <input type="password" style="width: 100%;">
+
+        <div class="row text-center">
+            <div class="div">
+                <button style="width: 150px;" class="btn btn-success">Đăng Nhập</button>
+            </div>
+        </div>
+
+    </form>
+
+    <form action="" id="lh">
+        <div class="close">X</div>
+        <div class="row text-center">
+            <h3>Liên hệ</h3>
+        </div>
+
+        <div class="fm my-3">
+            <input type="text" class="w-100" id="email" placeholder="email">
+        </div>
+
+        <div class="fm">
+            <textarea name="" id="" cols="35" rows="10" placeholder="Hãy ghi điều bạn muốn nói với shop nhé..."></textarea>
+        </div>
+
+        <div class="w-100 text-center mt-2">
+            <div class="div">
+                <button style="width: 150px;" class="btn btn-success">Gửi</button>
+            </div>
+        </div>
+    </form>
+
+
+    <header>
+        <div class="row frame-heaer">
+            <div class="row">
+                <div class="col-md-8 cch text-center text-light">SHOP KẼM NHUNG MYLOVE - TRAO GỬI YÊU THƯƠNG</div>
+                <div class="col-md-4 cch text-center">
+                    <button type="button" class="btn btn-light"
+                        id="btn-login"><i class="fa-solid fa-circle-user text-dark" style="font-size: 21px;"></i></button>
+
+                        <button type="button" class="btn btn-light"
+                        id="btn-lh"><i class="fa-solid fa-square-phone text-dark" style="font-size: 22px;"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row">
+            <nav class="navbar navbar-expand-sm navbar-dark bg-white">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="javascript:void(0)"><img src="./img/logo.jpg" width="50px"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mynavbar">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="index.html" href="javascript:void(0)">Trang
+                                    Chủ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="gioithieu.html" href="javascript:void(0)">Giới
+                                    Thiệu</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="sanpham.html" href="javascript:void(0)">Sản Phẩm</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="tintuc.html" href="javascript:void(0)">Tin
+                                    Tức</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-black" href="lienhe.html" href="javascript:void(0)">Liên Hệ</a>
+                            </li>
+
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="text" placeholder="Tìm kiếm">
+                            <button class="btn btn-primary me-2" type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+
+    </div>
+
+    <div class="row">
+        <div class="col-md-8 detail">
+            <div class="hinh text-center"><img src="./img/sphoa7.jpg" alt="" style="height: 300px;" id="hienthi"></div>
+            <div class="row justify-content-center">
+                <div class="frame border p-0" style="width: 100px; height: 100px;">
+                    <img src="./img/sphoa6.jpg" alt="">
+                </div>
+                <div class="frame border p-0" style="width: 100px; height: 100px;">
+                    <img src="./img/spkep2.jpg" alt="">
+                </div>
+                <div class="frame border p-0" style="width: 100px; height: 100px;">
+                    <img src="./img/spkem3.jpg" alt="">
+                </div>
+                <div class="frame border p-0" style="width: 100px; height: 100px;">
+                    <img src="./img/spvong6.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 detail border p-3" style="height: 420px;">
+            <h3 id="name">SẢN PHẨM KẼM NHUNG</h3>
+            <p >
+                <p id="description">
+                    ghi chu
+                </p>
+                - Phù hợp cho nhiều dịp <br>
+                • Tặng sinh nhật <br>
+                • Quà tặng người yêu <br>
+                • Quà 8/3, 20/10 <br>
+                • Quà kỷ niệm, tốt nghiệp <br>
+                • Trang trí phòng, bàn làm việc
+
+            </p>
+            <h5  id="price" style="color: red;">Giá 170.000</h5>
+            <button class="btn btn-primary">Mua ngay</button>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="row border p-4">
+            <h3>Chi Tiết Sản Phẩm</h3>
+
+            <div class="col-md-6">
+                <img src="./img/spkhoa1.jpg" alt="" style="width:100%; height:350px;">
+            </div>
+
+            <div class="col-md-6 pt-5">
+                <p><b>Tên sản phẩm:</b> BÓ HOA KẼM NHUNG HANDMADE </p>
+                <p><b>Thương hiệu:</b> Pinkie Pie</p>
+                <p><b>Xuất xứ:</b> Việt Nam</p>
+                <p><b>Khối lượng:</b> 150g</p>
+                <p><b>Bảo quản:</b> Nơi khô ráo, tránh nơi ẩm ướt</p>
+            </div>
+
+            <div class="mt-3">
+                <h4>Mô Tả Chi Tiết</h4>
+                <p>
+                    - Những bông tulip màu hồng được làm thủ công tỉ mỉ mềm mại, tạo nên vẻ đẹp nhẹ nhàng và đáng yêu.
+                    <br>
+                    Bó hoa được gói giấy pastel thanh lịch, kèm nơ lụa xinh xắn, mang lại cảm giác sang trọng và ấm áp.
+                    <br>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <h1 class="text-center">SẢN PHẨM LIÊN QUAN</h1>
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./img/sphoa6.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Đoá Hoa</h4>
+                        <p class="card-text">Đóa hoa kẽm nhung được làm thủ công tỉ mỉ với màu sắc nhẹ nhàng, mang vẻ
+                            đẹp
+                            tinh tế
+                            và bền lâu theo thời gian. Sản phẩm thích hợp làm quà tặng cho bạn bè, người yêu hoặc trang
+                            trí
+                            góc làm việc, góc học tập thêm ấm áp và dễ thương.</p>
+                        <a href="#" class="btn btn-success">Thêm</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./img/spkem1.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Kẽm pastel 50 cọng</h4>
+                        <p class="card-text">Bộ kẽm nhung màu pastel gồm 50 cọng với màu sắc tươi sáng, mềm mại và dễ
+                            uốn.
+                            Đây là nguyên liệu lý tưởng để làm các sản phẩm handmade như hoa len, vòng hoa, đồ trang trí
+                            hoặc đồ thủ công sáng tạo cho người yêu DIY.</p>
+                        <a href="#" class="btn btn-success">Thêm</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./img/spvong2.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Vòng hoa nhí</h4>
+                        <p class="card-text">Vòng hoa nhí xinh xắn được làm thủ công từ kẽm nhung và phụ kiện trang trí,
+                            mang phong cách nhẹ nhàng và đáng yêu. Sản phẩm thích hợp để làm phụ kiện chụp ảnh, trang
+                            trí
+                            phòng hoặc làm quà tặng ý nghĩa.</p>
+                        <a href="#" class="btn btn-success">Thêm</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center">
+                    <img class="card-img-top" src="./img/spkhoa10.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Khoá thỏ</h4>
+                        <p class="card-text">Móc khóa thỏ kẽm nhung nhỏ xinh được móc thủ công với thiết kế đáng yêu và
+                            mềm mại.
+                            Sản phẩm có thể dùng để trang trí balo, túi xách hoặc làm quà tặng dễ thương cho bạn bè và
+                            người
+                            thân.</p>
+                        <a href="#" class="btn btn-success">Thêm</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="container1 mt-4">
+        <img src="./img/slider2.jpg" class="main-img">
+    </div>
+    <div class="row my-4 border-bottom">
+        <h3>GIAO HÀNG</h3>
+    </div>
+    <div class="row text-center">
+        <div class="col-md-4">
+            <h5>🚚 Giao hàng nhanh</h5>
+            <p>Giao hàng toàn TP.HCM trong ngày.</p>
+        </div>
+        <div class="col-md-4">
+            <h5>📦 Đóng gói cẩn thận</h5>
+            <p>Sản phẩm được đóng gói kỹ, đảm bảo không hư hỏng.</p>
+        </div>
+        <div class="col-md-4">
+            <h5>💰 Thanh toán linh hoạt</h5>
+            <p>Thanh toán khi nhận hàng hoặc chuyển khoản.</p>
+        </div>
+    </div>
+    <div class="row my-4 border-bottom">
+        <h3>Đánh Giá Khách Hàng</h3>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card p-3 text-center">
+                <div class="fr1"><img src="./img/avt3.jpg" alt="" style="width:150px"></div>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Sản phẩm rất đẹp, đóng gói đẹp.</p> <b>Phú Vỹ</b>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 text-center">
+                <div class="fr1"><img src="./img/avt1.jpg" alt="" style="width:150px"></div>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Nhiều loại sản phẩm thú vị, giá hợp lý.</p> <b>Nhã An</b>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3 text-center">
+                <div class="fr1"><img src="./img/avt2.jpg" alt="" style="width:150px"></div>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Giao hàng nhanh, sẽ mua lại.</p> <b>Minh Đức</b>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    <footer>
+        <div class="row">
+            <div class="col-md-4">
+                <h3>Shop Kẽm Nhung</h3>
+                <p>Công ty trách nhiệm hữu hiệu.</p>
+                <p>Liên hệ: 0123456789 </p>
+                <p>© 2026 Website Bán Hàng</p>
+
+            </div>
+            <div class="col-md-4">
+                <h3>Các địa chỉ chi nhánh</h3>
+                <p>Địa chỉ chi nhánh 1: Đường AD, Phường BCC, Thành phố.HCM</p>
+                <p>Địa chỉ chi nhánh 2: Đường EFV, Phường MNT, Thành phố.HCM</p>
+            </div>
+            <div class="col-md-4">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!3m2!1sen!2s!4v1773043099698!5m2!1sen!2s!6m8!1m7!1sLquIWzqGMQkVHdbtW45chA!2m2!1d10.75559451282622!2d106.6642531418932!3f152.82611!4f0!5f0.7820865974627469"
+                    width="50%" height="150" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $(".frame").click(function () {
+                let img = $(this).find("img").attr("src");
+                $("#hienthi").attr("src", img);
+            });
+        })
+    </script>
+
+    <script>
+        $(document).ready(function () {
+            $(".frame-danhmuc > ul > li > ul").hide();
+            $(".frame-danhmuc > ul > li").click(function () {
+                $(this).children("ul").slideToggle();
+            })
+            $("#login").hide();
+            $("#btn-login").click(function () {
+                $("#login").toggle();
+                $(".close").click(function () {
+                    $("#login").hide();
+                })
+            })
+
+        })
+    </script>
+
+    <script src="js/sanpham.js">
+
+    </script>
+
+<script>
+        let currentUrl = window.location.href;
+        let url = new URL(currentUrl);
+
+        let id = Number(url.searchParams.get("id")); // ép kiểu
+
+        let vt = sanpham.findIndex(sp => sp.id === id);
+
+        var obj = null;
+
+        if (vt !== -1) {
+            obj = sanpham[vt];
+
+            document.getElementById("hienthi").src = `img/${obj.image}`;
+            document.getElementById("name").innerText = obj.name;
+            document.getElementById("price").innerText = obj.price;
+            document.getElementById("description").innerText = obj.description;
+
+        } else {
+            console.log("Không tìm thấy sản phẩm");
+        }
+
+    </script>
+        <script>
+            $(document).ready(function () {
+                $("#lh").hide();
+                $("#btn-lh").click(function () {
+                    $("#lh").toggle();
+                    $(".close").click(function () {
+                        $("#lh").hide();
+                    })
+                })
+            })
+    
+        </script>
+    
+    </body>
+
+</html>
